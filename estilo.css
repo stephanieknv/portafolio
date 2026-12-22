@@ -1,0 +1,463 @@
+* {
+	font-family: "Gentium Book Plus", serif;
+	text-decoration: none;
+	margin: 0px;
+	}
+.titulo{
+	
+		background-color: #523842;
+		padding: 3%;
+		margin: 0%;
+		height: 150;
+		border: #523842;
+		
+
+}
+.monografia {
+		filter: opacity(99%);
+	background-color: #F2D5E0;
+
+}
+
+.m1 {
+	float: left;	
+}
+.m3 {
+float: right;
+}
+
+
+nav ul {
+	margin: 0;
+	border-radius: 0px;
+	list-style-type: none;
+	text-align: center;
+	background-color: #A66A7A;
+}
+nav li {
+	display: inline-flex;
+}
+nav a {
+	color: #F2D5E0;
+	font-size: 26px;
+	padding: 20px;
+	width: 150px;
+}
+nav ul a:hover {
+	background-color: #523842;
+}
+
+.intro {
+	padding-top: 15%;
+	padding-bottom: 25%;
+	padding-right: 15%;
+	padding-left: 15%;
+	background-color:#F2F2F2;
+	text-align:center;
+	
+	font-size: 50px;
+		color:#523842;
+}
+
+.saludo {
+	display: flex;
+	background-color: #F2D5E0;
+	padding: 300px;
+
+}
+	
+.hola {
+	font-size: 50px;
+	padding-top:0%;
+	padding-right: 0%;
+	padding-left: 5%;
+	display: flex;
+	background-color: #F2D5E0;
+	text-align:left;
+	text-align: justify;
+	font-size: 50px;
+		color:#523842;
+}
+
+.presentacion {
+	padding-top:10%;
+	padding-left: 5%;
+	padding-bottom: 0%;
+	padding-right: 20;
+	display: flex;
+	background-color: #F2D5E0;
+	text-align:left;
+	text-align: justify;
+	font-size: 30px;
+		color:#523842;
+	
+}
+
+.Foto{    
+		padding: 0%;
+	float: right;
+	 	clip-path: ellipse(44% 44%);
+}
+
+
+.Servicios{
+		background-color: #523842;
+	text-align: center;
+	color: #F2D5E0;
+	padding: 2%;
+	margin: 0%;
+	height: 100;
+	font-size: 30px;
+}
+
+.Descripcion {
+	font-size: 28px;
+	padding: 15px;
+	margin: 50px;
+
+}
+
+.listaservicios {
+	list-style-type: none;
+	background-color: #523842;
+		display: inline-flex;
+	font-size: 25px;
+	
+}
+
+.piezas{
+	background-color: #523842;
+		display: inline-flex;
+	font-size: 28px;
+	margin: 10px;
+}
+
+.muestra {
+	 border: 10px solid #593640;
+
+}
+
+.contacto {
+	background-color: #F2A0B6;
+	padding: 1%;
+	margin: 0%;
+	height: 50;
+	font-size: 25px;
+ 	text-align: center;
+	color:#523842;
+}
+
+.medios{
+	 	margin: 5%;
+	padding: 0.5;
+	width: 0;
+	height: 0xp;
+	float: left;
+}
+
+
+table, tr,td {
+	padding: 5px;
+		border-collapse: collapse;
+		width: 20%;
+
+	}
+
+.texto {
+	text-align: left;
+	padding: 30%;
+	padding-left: 20%;
+}
+
+.iconos {
+	text-align: left;
+	padding: 5%;
+}
+
+.formulario {
+	display: flex;
+	width:80%;
+	height: 76vh;
+	justify-content: right;
+	align-items: right;
+	margin: 2%;
+	color:#523842;
+}
+
+form {
+	display: flex;
+	flex-flow:column ;
+	background-color: #F2D5E0;
+	width: 40%;
+	height: 100%;
+	justify-content: right;
+	align-items: center;
+	box-shadow: rgba(0, 0,0, 8) 0px 0px 10px;
+	border-radius: 8px;
+	color:#523842;
+	float: right;
+
+}
+
+input, textarea, select{ 
+	border: none;
+	resize: none;
+	outline: none;
+	padding: 15px;
+	width: 79.5%;
+	margin: 20px;
+	transition: all 300ms;
+	border-bottom:1px solid;rgb:(0,0,0, 0.2);
+	background-color: #F2D5E0;
+	font-size: 20px;
+
+}
+
+select {
+	border: none;
+	resize: none;
+	outline: none;
+	padding: 15px;
+	width: 82%;
+	margin: 20px;
+	transition: all 300ms;
+	border-bottom: 1px solid;
+	border-bottom: 1px solid rgba (0,0,0,0.2);
+	border-bottom-color: #523842;
+}
+
+
+input:focus,textarea:focus, style:focus{
+	border-bottom-color:#F2A0B6 ;
+}
+
+button{
+	border: none;
+	outline: none;
+	background-color: #F2A0B6;
+	padding: 15px;
+	width: 200px;
+	font-size: 20px;
+	border-radius: 3px;
+	box-shadow:rgba(0, 0,0, 5) 0px 0px 5px;
+	margin: 20xp 0px;
+	cursor: pointer;
+	transition: all 300ms;
+}
+
+button:hover {
+	transform:scale(1.05);
+	box-shadow:rgba(0, 0,0, 9) 0px 0px 10px;
+
+}
+
+footer {
+	background-color: #F2F2F2;
+	text-align: center;
+	font-size: 100%;
+	padding:1.5%;
+	display: block;
+	width: 100%;
+	
+}
+
+.menu-toggle {
+	display: none;
+}
+
+@media (max-width: 1200px) {
+	.saludo {
+		flex-direction: column;
+		padding: 80px 10px;
+		align-items: center;
+
+	}
+
+	.Foto {
+		float: none;
+		margin-top: 30px;
+	}
+
+	.listaservicios {
+		flex-direction: column;
+		align-items: center;
+
+	}
+
+
+	.monografia img {
+		width: 90% !important;
+		height: auto !important;
+		float: none;
+		display: block;
+		margin: 0 auto 20px auto;
+
+
+
+	}
+}
+
+@media (max-width: 900px) {
+	.intro {
+		font-size: 32px;
+		padding: 10% 5%;
+	}
+
+	.hola {
+		font-size: 36px;
+		padding-left: 0;
+	}
+
+	.presentacion {
+		font-size: 22px;
+		padding-left: 0;
+		padding-top: 5%;
+	}
+
+	.Servicios {
+		font-size: 22px;
+	}
+
+	.Descripcion {
+		font-size: 18px;
+		margin: 20px;
+	}
+	.listaservicios {
+		font-size: 18px;
+	}
+
+	.piezas {
+		font-size: 20px;
+	}
+
+	.muestra {
+		width: 90% !important;
+		height: auto !important;
+		max-width: 350px;
+
+	}
+
+	.formulario {
+		flex-direction: column;
+		width: 100%;
+		height: auto;
+		align-items: center;
+		justify-content: center;
+
+	}
+
+	form {
+		width: 90%;
+		min-width: 220px;
+		height: auto;
+
+	}
+}
+
+@media (max-width: 768px) {
+	.titulo img {
+		width: 90% !important;
+		height: auto !important;
+	}
+
+	.menu-items {
+		position: absolute;
+		background: #A66A7A;
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		height: -webkit-fill-available;
+		align-items: stretch;
+		transform: translateX(-100%);
+		transition: 0.3s ease all;
+	}
+
+	.menu-items ul {
+		padding-left: 300px;
+	}
+
+	.menu-items li {
+		width: 100%;
+	}
+
+	.menu-items a {
+		text-align: center;
+		display: block;
+		transition: background-color 0.3s;
+	}
+
+	.menu-toggle {
+		display: flex !important;
+		flex-direction: column;
+		justify-content: center;
+		width: 40px;
+		height: 40px;
+		margin: 10px auto;
+
+	}
+
+	.menu-toggle span {
+		height: 5px;
+		width: 100%;
+		background: #F2D5E0;
+		margin: 5px 0;
+		border-radius: 2px;
+		transition: all 0.2s linear;
+		display: block;
+
+	}
+
+	.close span {
+		transform: rotate(45deg) translate(0px, 0px);
+	}
+
+	.close span:nth-child(2) {
+		display: none;
+	}
+	.close span:nth-child(3) {
+		transform: rotate(-45deg) translate(-5px, 1px);
+	}
+
+	.open {
+		transform: translateX(0) !important;
+	}
+
+	.monografia {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.monografia img {
+		width: 95% !important;
+		height: auto !important;
+		margin-bottom: 10px;
+	}
+
+	.contacto {
+		font-size: 18px;
+		padding: 2%;
+	}
+
+	.medios {
+		float: none;
+		margin: 2% auto;
+		width: 100%;
+	}
+
+	table, tr, td {
+		width: auto;
+		font-size: 14px;
+	}
+
+	.formulario {
+		width: 100%;
+		margin: 0;
+
+	}
+
+	form {
+		width: 98%;
+		min-width: 160px;
+	}
+}

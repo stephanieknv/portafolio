@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Sitio web Stephanie</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+
+	<div class="titulo">
+		<center><img src="imagenes/Stephanie 2.png" width="500"height="125"></center>
+	</div>
+	<div class="monografia">
+		<img class="m1" src="imagenes/Mografia.png" width="634"height="620">
+		<img class="m2"src="imagenes/Mografia.png" width="634"height="620">
+		<img class="m3" src="imagenes/Mografia.png" width="634"height="620">
+
+
+	</div>
+
+	<nav>
+		<div class="menu-items" id="_items">	
+			<ul>
+				<li><a href="#Inicio">Inicio</a></li>
+				<li><a href="#acerca">Acerca de mí</a></li>
+				<li><a href="#servicios">Servicios</a></li>
+				<li><a href="#contacto">Contacto</a></li>
+			</ul>
+		</div>
+		<div class="menu-toggle" id="_toggle">
+			<span></span>
+			<span></span>
+			<span></span>
+		</div>
+</nav>
+	
+	<nav class="intro" id="Inicio">
+		<p>Bienvenido. Aquí podrás explorar mis proyectos de diseño gráfico. Cada creación nace de una idea, un sentimiento y el deseo de conectar a través del diseño.</p>
+	</nav>
+
+		<div class="saludo" id="acerca">
+			<div>
+				<h2 class="hola">Hola, soy Stephanie Niño</h2>
+				<p class="presentacion">Soy diseñadora gráfica formada en la Fundación Universitaria Los Libertadores, apasionada por el color, la tipografía y las composiciones que generan conexión. Manejo programas como Illustrator, Photoshop, y disfruto experimentar con tendencias de diseño para crear piezas únicas. Me gusta conectar con las personas, comprender sus ideas y sentimientos para adaptarme y aportar un toque innovador a cada proyecto.</p>
+			</div>
+			<div class="Foto">
+				<img src="imagenes/Foto.jpeg"width="390"height="540">
+			</div>
+		</div>	
+	
+
+		<div class="Servicios" id="servicios">
+			<div>
+				<h1>Servicios</h1>
+				<p class="Descripcion">Diseño de piezas publicitarias, monografías e ilustraciones únicas que transmiten tu mensaje con creatividad y estilo.</p>
+			</div>
+			<div>
+				<ul class="listaservicios">
+					<li class="muestras">
+						<h2 class="piezas">Piezas publicitarias</h2>
+						<br>
+						<img class="muestra" src="imagenes/Carnaval.png" width="370" height="581">
+					</li>
+					<li>
+						<h2 class="piezas">Tipografías</h2>
+						<br>
+						<img class="muestra" src="imagenes/Alfabeto Villanos Disney (2).png" width="500" height="580">
+					</li>
+					<li class="muestras">
+						<h2 class="piezas">Ilustraciones</h2>
+						<br>
+						<img class="muestra" src="imagenes/Personaje de circo.png" width="600" height="580">
+					</li>
+				</ul>
+			</div>
+		</div>
+	<div class="contacto" id="contacto">
+		<h1>Contáctame</h1>				
+		<div class="medios">
+			<table>
+				<tr>
+					<td><img src="imagenes/Tel 3.png" width="30" height="40"></td>
+					<td><h5 class="texto">+573124975061</h5></td>
+				</tr>
+				<tr>
+					<td><a href="mailto:koritza.nino@gmail.com">
+						<img class="iconos" src="imagenes/Correo .png" width="40" height="30"></td>
+					<td><h5 class="texto">koritza.nino@gmail.com</h5></td>
+				</tr>
+				<tr>
+					<td><a href="https://co.pinterest.com/Tephakor/_profile/">
+						<img class="iconos" src="imagenes/Pinterest.png" width="30" height="40"></td>
+					<td><h5 class="texto">Thephakor</h5></td>
+				</tr>
+				<tr>
+					<td><a href="https://www.instagram.com/s.koritza?igsh=eHZuaTFsMTUxdzB3">
+						<img class="iconos"src="imagenes/Instagram.png" width="38" height="38"> </td>
+					<td><h5 class="texto">s.koritza</h5></td>
+				</tr>
+			
+			</table>
+		</div>
+		<div class="formulario">
+			<form action="https://formsubmit.co/koritza.nino@gmail.com" method="POST">
+				<h2>¿Listo para contarme tu idea? Cuéntamela aquí.</h2>
+				<input type="text" name="Nombre" placeholder="Nombre">
+				<input type="text" name="Correo" placeholder="Correo">
+				<input type="text" name="Teléfono" placeholder="Teléfono">
+				<select id="Servicio" name="Servicio">
+					<option value="Piezas publicitarias">Piezas publicitarias</option>
+					<option value="Tipografías">Tipografías</option>
+					<option value="Ilustraciones">Ilustraciones</option>
+					<option value="Otro">Otro</option>
+				</select>
+				<input type="text" name="Idea" placeholder="Deja aquí tu idea">
+				<button>Enviar mensaje</button>
+
+			</form>
+		</div>
+	</div>
+	
+	
+<footer>Derechos reservados de autor &copy; 2025 </footer>
+<script>
+  _toggle.onclick = () => {
+		_items.classList.toggle("open")
+		_toggle.classList.toggle("close")
+	}
+</script>
+</body>
+</html>
